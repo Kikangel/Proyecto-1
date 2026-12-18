@@ -1,0 +1,7 @@
+flowchart TD
+    A([Inicio]) --> B[/"Leer anio"/]
+    B --> C{"(anio MOD 4 = 0 Y anio MOD 100 <> 0) O (anio MOD 400 = 0)"}
+    C -- Sí --> D[/"Mostrar: Es bisiesto"/]
+    C -- No --> E[/"Mostrar: No es bisiesto"/]
+    D --> F([Fin])
+    E --> F

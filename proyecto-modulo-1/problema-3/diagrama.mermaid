@@ -1,0 +1,18 @@
+flowchart TD
+    A([Inicio]) --> B[/"Leer peso (kg), altura (m)"/]
+    B --> V{"peso > 0 Y altura > 0"}
+    V -- No --> X[/"Mostrar: Datos no válidos"/]
+    V -- Sí --> C["imc = peso / (altura * altura)"]
+    C --> D[/"Mostrar imc"/]
+    D --> E{"imc < 18.5"}
+    E -- Sí --> F[/"Mostrar: Bajo peso"/]
+    E -- No --> G{"imc < 25"}
+    G -- Sí --> H[/"Mostrar: Normal"/]
+    G -- No --> I{"imc < 30"}
+    I -- Sí --> J[/"Mostrar: Sobrepeso"/]
+    I -- No --> K[/"Mostrar: Obesidad"/]
+    X --> Z([Fin])
+    F --> Z
+    H --> Z
+    J --> Z
+    K --> Z
